@@ -1,3 +1,12 @@
+```
+███╗   ██╗ ██████╗ ██╗  ██╗ █████╗ ████████╗ ██████╗  ██████╗ ██╗     ███████╗
+████╗  ██║██╔═══██╗╚██╗██╔╝██╔══██╗╚══██╔══╝██╔═══██╗██╔═══██╗██║     ██╔════╝
+██╔██╗ ██║██║   ██║ ╚███╔╝ ███████║   ██║   ██║   ██║██║   ██║██║     ███████╗
+██║╚██╗██║██║   ██║ ██╔██╗ ██╔══██║   ██║   ██║   ██║██║   ██║██║     ╚════██║
+██║ ╚████║╚██████╔╝██╔╝ ██╗██║  ██║   ██║   ╚██████╔╝╚██████╔╝███████╗███████║
+╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝    ╚═════╝  ╚═════╝ ╚══════╝╚══════╝
+```
+
 # NoxaTools Terminal
 
 > AppID'sini bildiğiniz **tüm Steam oyunlarını** anında kütüphanenize ekleyin ve indirin.  
@@ -162,8 +171,6 @@ GitHub engelli olabilir. Araç zaten `ghproxy.net` ve `gh-proxy.com` mirror'lar�
 ## Yasal Uyarı
 
 Bu araç eğitim ve kişisel testler için yazılmıştır. Korsanlığı teşvik etmez. Lisansı olmayan oyunları indirmek yerel yasalara göre suç olabilir. Sorumluluk kullanıcıya aittir. Steam Hizmet Şartları'nı ihlal eden kullanımlardan doğacak sonuçlardan geliştirici sorumlu değildir.
-
-**Oyunları satın alın. Geliştiriciler emek veriyor. 🙏**
 
 ---
 
